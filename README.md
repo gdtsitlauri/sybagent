@@ -111,7 +111,8 @@ All numbers come from `tables/RESULTS.md`. N = 200 honest agents and 5 seeds unl
     - The twin mirrors 52,557 (Ethereum) and 99,185 (Base) registered agents and syncs live (4 s behind the chain
       head).
     - Taking all top-5 places of reputation-based discovery needs a median of 8 (Ethereum) and 9 (Base) identities
-      per category. With 3 anchors, a 50% eclipse needs 201,688 and 377,501. The what-if engine confirms the costs.
+      per category. With 3 anchors, a 50% eclipse needs 201,688 and 377,501, computed on the registry size at the
+      last weekly snapshot (52,424 and 98,121 agents). The what-if engine confirms the costs.
     - Next-week agent activity is predicted with AUC 0.91 (Ethereum) and 0.79 (Base), above recent-activity and
       popularity baselines.
 13. **The guarantees are tight and the results robust (studies 3, 11, 15; Propositions 1b, 2b, 7).**
@@ -154,8 +155,9 @@ All numbers come from `tables/RESULTS.md`. N = 200 honest agents and 5 seeds unl
     - At most 1 honest agent was banned in any run; the RL attacker learns to always lie (8.4%).
 17. **Anchors make deposits tiny (digital twin).** An attack of value V does not pay when each identity costs more than
     V / (identities needed). Without anchors, taking all top-5 places of a category needs 8 identities on Ethereum;
-    with 3 anchors, an eclipse with probability 1/2 needs 202,192. The deterring deposit is 25,274x smaller with
-    anchors (42,398x on Base).
+    with 3 anchors, an eclipse with probability 1/2 needs 202,192. This uses all 52,557 registered agents at the end of
+    the sync, so it is slightly above finding 12's 201,688, which uses the last weekly snapshot. The deterring deposit
+    is 25,274x smaller with anchors (42,398x on Base).
 18. **Real questions, real answers (study 17).** On 360 MMLU questions answered by Qwen2.5-3B (expert 64%,
     non-specialist 58% accurate), honest agents alone use 41% wrong answers. With 200 always-lying Sybils: 100% without
     a defense, 95% with anchors, 90% with second opinions, and 38% with verification at v = 0.2, which bans all Sybils

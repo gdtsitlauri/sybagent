@@ -83,7 +83,7 @@ Planted Sybil blocks: recall 45% at pair density 0.05, 93% at 0.2, 100% at 0.5.
 | registered agents | 52,557 | 99,185 |
 | next-week activity AUC: twin / recent / popularity | 0.91 / 0.78 / 0.78 | 0.79 / 0.75 / 0.72 |
 | identities for a full top-5 eclipse, reputation discovery (median tag) | 8 | 9 |
-| same with 3 anchors, P = 0.5 | 201,688 | 377,501 |
+| same with 3 anchors, P = 0.5 (registry at the last weekly snapshot: 52,424 / 98,121) | 201,688 | 377,501 |
 | boosted top-5 entries: AUC of low cost / of activity | 0.27 / 0.88 | 0.43 / 0.74 |
 
 Live sync: median lag 4 s behind the chain head, 0.4 s per sync.
@@ -112,7 +112,7 @@ On-chain blocklist: 1.63M gas per judgement (15 seats), 4.30M (45); draws with t
 ## 22. Verifiable answers (worst case over four attackers)
 
 B = 200: 89% without verification -> 30% at v = 0.05 and 7.6% at v = 0.2 (proof ban + verified reputation); always-lying Sybils at v = 0.05: 7.8%, 200 of 200 banned, 0.15 verifications per task. B = 400: 94% -> 18% at v = 0.2. Sleepers at B = 200: 30% (v = 0.05), 7.4% (v = 0.2). Honest agents banned: at most 1 per run. RL attacker (B = 200, v = 0.05): 8.4%.
-Deposits: without anchors 8 identities take all top-5 places (Ethereum); with 3 anchors an eclipse with probability 1/2 needs 202,192; deterring deposit 25,274x smaller (Base 42,398x).
+Deposits: without anchors 8 identities take all top-5 places (Ethereum); with 3 anchors an eclipse with probability 1/2 needs 202,192 (all 52,557 registered agents at the end of the sync; study 14 uses the last weekly snapshot, hence 201,688); deterring deposit 25,274x smaller (Base 42,398x).
 
 ## 17. Real questions, real answers (MMLU, Qwen2.5-3B)
 

@@ -105,6 +105,18 @@ It is not an exhaustive SoK-style review. Newer publications must be checked aga
 | G4 | BotSim (AAAI 2025) [link](https://ojs.aaai.org/index.php/AAAI/article/view/33575/35730). Breaking & Defending LLM Bot Detection (2026) [link](https://arxiv.org/pdf/2608.15893) | LLM bots **inside human** networks evade detectors. An adjacent field in a different setting: there, a human trust graph exists. |
 | G5 | ERC-8004 on-chain registries (Ethereum, BSC, Base) | Public data for evaluating the defence on a real review graph. |
 
+### H. Digital twins of blockchain systems (related to study 14)
+
+Added after the study. The ERC-8004 twin of study 14 mirrors a blockchain registry and estimates attack costs on it,
+so this line of work is its closest related work.
+
+| # | Source | What it does | Relation to SybAgent |
+|---|---|---|---|
+| H1 | Diamantopoulos, Tziritas, Bahsoon, Theodoropoulos, *Digital Twins for Dynamic Management of Blockchain Systems* (2022) [link](https://arxiv.org/abs/2204.12477) | A digital twin that manages a blockchain at runtime, e.g. by switching consensus protocols. | Same idea as our twin. SybAgent adds a new thing to manage: the Sybil defence. |
+| H2 | Diamantopoulos, Tziritas, Bahsoon, Theodoropoulos, *Dynamic Data-Driven Digital Twins for Blockchain Systems* (DDDAS 2022) [link](https://arxiv.org/abs/2312.04226) | A DDDAS feedback loop: RL agents and simulation improve the twin's decisions. | How our twin could close the loop: choose anchors and deposits, test them in simulation first. |
+| H3 | Diamantopoulos, Tziritas, Bahsoon, Zhang, Theodoropoulos, *Dynamic Digital Twins of Blockchain Systems: State Extraction and Mirroring* (DS-RT 2024) [link](https://arxiv.org/abs/2412.05527) | Algorithms that extract a blockchain's state and mirror it in the twin. | Our twin mirrors ERC-8004 live (4 s behind the head); their algorithms address the same synchronisation problem. |
+| H4 | Diamantopoulos, Tziritas, Bahsoon, Theodoropoulos, *Decentralised Blockchain Management Through Digital Twins* (AsiaSim 2025) [link](https://arxiv.org/abs/2510.07901) | Several twins agree through a secondary blockchain and push the decision to the managed chain. | The closed loop our twin lacks: it only reads. Also raises the question of Sybils among the twins that vote. |
+
 ---
 
 ## 3. The gap, stated precisely
